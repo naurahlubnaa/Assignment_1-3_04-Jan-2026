@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>JavaScript Assignment</title>
+</head>
+<body>
+
+  <h2>1. Deklarasi Variabel</h2>
+  <p id="data"></p>
+
+  <h2>2. Operator Aritmatika</h2>
+  <p id="math"></p>
+
+  <h2>3. Percabangan If-Else</h2>
+  <p id="result"></p>
+
+  <script>
+    // 1. Deklarasi Variabel
+    const name = "Naurah Lubnaa";
+    const age = 15;
+    const isStudent = true;
+
+    document.getElementById("data").innerHTML =
+      "Name: " + name + "<br>" +
+      "Age: " + age + "<br>" +
+      "Is Student: " + isStudent;
+
+    // 2. Operator Aritmatika
+    let a = 10;
+    let b = 5;
+
+    let tambah = a + b;
+    let kurang = a - b;
+    let kali = a * b;
+    let bagi = a / b;
+
+    document.getElementById("math").innerHTML =
+      "Addition: " + tambah + "<br>" +
+      "Subtraction: " + kurang + "<br>" +
+      "Multiplication: " + kali + "<br>" +
+      "Division: " + bagi;
+
+    // 3. Percabangan If-Else
+    let score = 80;
+    let status;
+
+    if (score >= 75) {
+      status = "Lulus";
+    } else {
+      status = "Tidak Lulus";
+    }
+
+    document.getElementById("result").innerHTML =
+      "Score: " + score + "<br>" +
+      "Status: " + status;
+  </script>
+
+</body>
+</html>
